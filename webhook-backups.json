@@ -1,0 +1,44 @@
+{
+  "version": 7,
+  "backups": [
+    {
+      "name": "Payment methods",
+      "messages": [
+        {
+          "data": {
+            "content": "How you can pay and how much?\nSee my full price info below",
+            "embeds": [
+              {
+                "description": "At the moment i only accept via paypal and roblox/robux, i do not accept percentage of the game.",
+                "color": 14331215
+              },
+              {
+                "title": "Prices",
+                "description": "I offer professional Roblox scripting and UI design services.  \nPrices vary depending on the complexity, scope, and urgency of the project. \n\nPrices start from 20$.\n\nThe price rate in robux it's based in the new DevEx dolar rate conversion.\n<:robux:1478712512240160919> 10,000 converts to $38.00 USD.\n\nFor more reference on prices, check [#feedback](https://canary.discord.com/channels/1472363383453122561/1478707334946492468).",
+                "color": 7920486,
+                "fields": [
+                  {
+                    "name": "Contact",
+                    "value": "To request a commision. DM me only.\n<:discord:1478699626214195330> - <@1066063645768958135>"
+                  }
+                ]
+              },
+              {
+                "title": "My Payment Methods",
+                "description": "<:Robux:1478712512240160919> **[Robux Payment place](https://roblox.com/games/131675705304504)**\n\n<:paypal:1478714869661302887> **[PayPal](https://paypal.me/AVillalbaGonzalez)**",
+                "color": 12845053
+              }
+            ],
+            "attachments": []
+          },
+          "reference": ""
+        }
+      ],
+      "targets": [
+        {
+          "url": "https://canary.discord.com/api/webhooks/1478703441995108515/fk7nRPEjjd0ZmGwEthnn8-i0aqdu27_5iM5bcgBGlOxdBsYm3_g-VDiqhkGwGnkL4pGC"
+        }
+      ]
+    }
+  ]
+}
